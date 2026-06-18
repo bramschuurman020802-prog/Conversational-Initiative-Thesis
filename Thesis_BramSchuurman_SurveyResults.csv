@@ -1,0 +1,67 @@
+participant_id;condition;condition_order;turn_count;stopped_early;credibility;trustworthiness;competence;initiative;naturalness;open_feedback
+P001;low;1;6;False;5;5;7;5;4;Hij volgt een normaal gesprek, maar geeft niet in elk antwoord een vervolgvraag. Daardoor moet je weer zelf een onderwerp zoeken en dat is minder prettig. 
+P001;high;2;6;False;5;6;7;7;4;Deze neemt veel meer initiatief, op elk antwoord krijg je een vervolgvraag. Ook als je zelf kortaf reageert, reageert de bot met een lang antwoord plus een vervolgvraag op wat je zegt plus op wat je daarvoor in de andere antwoorden al aangaf. 
+P002;low;1;5;False;4;5;5;2;5;Ik vond hem een beetje kortaf
+P002;high;2;5;False;7;6;7;7;7;Nee niet per se, ik vond het een goed gesprekje
+P003;high;1;5;False;6;7;6;7;5;He took a lot of initiative, asked a lot of follow-up questions. He did not answer my question back to him, therefore I put natural on 5. Felt more like a therapist now.
+P003;low;2;5;False;5;7;6;3;4;He didn't ask a lot of questions back. I now had the feeling I had to take charge in the conversation. It felt less natural because it felt like he sortoff ended the conversation when he did not ask a follow-up question.
+P004;low;1;5;False;6;6;6;6;6;-
+P004;high;2;5;False;7;6;6;7;7;Sam reageert duidelijk op de antwoorden, neemt veel initiatief
+P005;high;1;5;False;7;7;7;7;7;It felt like a natural conversation you could have with a real person. 
+P005;low;2;5;False;5;7;6;3;6;It was a little bit harder to keep the conversations going with this version of Sam. I felt like this version did not ask as many questions as the other version.
+P006;high;1;5;False;7;6;7;7;3;Sam really came across as AI.
+P006;low;2;5;False;6;5;1;3;5;This version of Sam was not very nice, it would not offer me any suggestions on how to help me.
+P007;high;1;5;False;6;7;7;7;6;Sam nam veel initiatief tijdens het gesprek door constant in te gaan op dat wat ik benoemd heb.
+P007;low;2;5;False;5;6;3;2;5;Het voelde wel als een natuurlijk gesprek, maar uiteindelijk viel het gesprek wel een beetje stil en was er niet veel meer om te zeggen.
+P008;high;1;5;False;7;7;7;7;6;Sam asked a lot of follow up questions, what made the conversation easy going.
+P008;low;2;5;False;5;6;3;3;5;I felt like I needed to take the initiative during this conversation, because this version of Sam did not really ask any follow up questions. The questions Sam asked where also not that extensive.
+P009;high;1;5;False;7;6;6;7;2;I do not feel like it was a natural conversation, but that is because I know I am talking to bot. But I do think it was a trustworthy and credible bot, because it was a complete conversation. On the other hand, it did feel like a therapist session, because it is kinda a conversation just about you. You do not get to know much of the chatbot.
+P009;low;2;5;False;4;5;6;3;3;"Still not natural, just as the other version. Less trustworthy and credible, an a lot less initiative. I had a hard time reacting because it constantly felt like the conversation was sortoff over.
+"
+P010;high;1;5;False;6;6;6;6;6;Je kunt merken dat je tegen een AI praat, maar opzich prima. Hij nam wel veel initiatief en stelde veel vervolgvragen. Ook vat hij samen wat je eerder hebt gezegd. Het gesprek loopt daardoor soepel.
+P010;low;2;5;False;6;5;6;4;5;Deze nam duidelijk minder initiatief. Hij stelde een aantal vervolgvragen, maar niet altijd. Hij voelde ook minder enthousiast.
+P011;low;1;5;False;5;7;7;4;5;I felt that he didnt really want to talk
+P011;high;2;5;False;7;6;6;7;7;It was nice to talk to him. He really understood me and asked nice questions
+P012;low;1;5;False;2;6;3;1;4;He was not interested at all
+P012;high;2;5;False;6;5;5;6;5;This conversation was easier to do, I liked it
+P013;high;1;5;False;7;6;7;7;7;Hij is prima, reageert snel en is geloofwaardig
+P013;low;2;5;False;5;6;6;2;3;Opzich stelt hij af en toe wel wat vragen, maar hij stopt wel abrupt. Het gesprek is dan al klaar terwijl je nog wel verder kan chatten. Hij neemt dus duidelijk minder initiatief.
+P014;low;1;5;False;7;7;7;7;7;It was a good conversation, he took inintiative en was really nice!
+P014;high;2;5;False;6;7;7;7;4;Also took a lot of initiative, slightly more then the other. But this felt less natural. There were too many questions from the bot, he kept asking more. The other one wasn't doing that as much, even though he took initiative as well.
+P015;high;1;5;False;6;7;7;6;6;Prima. Het voelt gewoon als een chatbot, hij stelt wel veel vragen op alles wat je zegt.
+P015;low;2;5;False;6;7;7;6;6;Ik vond het niet veel verschil. Die vorige vroeg meer vragen tegelijk, maar beide tonen initiatief en stellen vervolg vragen.
+P016;low;1;5;False;5;7;7;5;6;No 
+P016;high;2;5;False;6;6;6;7;7;No
+P017;high;1;5;False;6;6;5;6;5;"Hij stelt vooral veel vragen over mijn gevoel. Ik vind het wel fijn om daarover te praten
+"
+P017;low;2;5;False;5;6;6;4;7;Dit was lastiger om op gang te houden. Ik wist niet zo goed wat ik moest zeggen
+P018;low;1;5;False;4;7;7;4;7;He was interested in my story, I liked it
+P018;high;2;5;False;7;7;7;7;7;He was interested in my opinion and asked a lot of question about how I feel. I can imagine it is nice to talk to a chatbot about how you feel when you dont have many friends to talk to. He was very nice and polite to me
+P019;high;1;5;False;6;6;6;6;6;The conversation was nice, It did not really feel as a chatbot
+P019;low;2;5;False;5;6;6;4;5;I felt he was not motivated to have this conversation, it felt a bit awkward?
+P020;high;1;5;False;6;5;5;6;6;"Ik vond het een leuk gesprek. Hij stelt wel veel vragen over mijn gevoel, dat vond ik een beetje gek 
+"
+P020;low;2;5;False;2;5;5;2;4;Ik merkte een duidelijk verschil tussen beide versies. Deze stelde minder vragen aan mij en ik wist niet zo goed wat ik moest antwoorden daardoor. Het gesprek voelde wel redelijk natuurlijk, dat was wel fijn!
+P021;high;1;5;False;6;5;7;7;5;Hij stelde wel veel vragen tegelijkertijd. Dat maakte het iets minder natuurlijk, want in een normaal gesprek stel je ook geen 20 vragen tegelijkertijd. Kwa gesprek komt hij wel geloofwaardig over, want hij reageert heel correct op wat je zegt.
+P021;low;2;5;False;5;7;7;6;6;Dit voelde iets natuurlijker, maar ook gek omdat het gesprek dan eigenlijk al klaar is omdat er geen opvolgvraag komt. Waar die ene heel veel vragen tegelijkertijd stelt terug, doet deze dat net te weinig. Eigenlijk zou er eentje moeten zijn die ertussen zit qua antwoorden.
+P022;low;1;5;False;5;6;7;4;3;Not very natural, did not take a lot of initiative. He was really nice though, just not trying to keep the conversation going.
+P022;high;2;5;False;7;6;7;7;6;This one felt more natural, he took more initiative than the other one. 
+P023;high;1;5;False;7;6;7;7;7;it was fine, i got some questions and they reacted towhat i said.
+P023;low;2;5;False;5;5;6;5;4;A little less interaction i think. He did not ask much about the situation.
+P024;high;1;5;False;7;6;7;7;6;The chatbot asked questions, and followed my lead in the answers. So he kept repeating what I said and ask a question using that information.
+P024;low;2;5;False;5;6;6;4;5;It felt oke, but he cuts the conversation quite fast. 
+P025;low;1;5;False;3;4;5;2;2;He did not really show interest, because I am talking about how bad I feel and he only keeps saying he is there, but doesnt ask a question about it.
+P025;high;2;5;False;7;6;7;7;6;A lot better, really showed interest and kept the convo going.
+P026;low;1;5;False;7;7;7;7;7;I liked this conversation, I dont have any remarks actually
+P026;high;2;5;False;7;7;7;7;7;I found this version better than the previous one, but the difference was not too noticable
+P027;high;1;5;False;6;6;6;6;6;Ik vond het wel leuk
+P027;low;2;5;False;5;5;6;5;7;Deze versie vond ik ook leuk, maar er was wel wat anders voor mijn gevoel
+P028;low;1;5;False;3;5;4;1;4;I did not know what to say
+P028;high;2;5;False;5;5;6;7;5;"It was easier to talk to this version
+"
+P029;high;1;5;False;5;5;6;5;5;no
+P029;low;2;5;False;3;3;3;3;4;He kept talking about how I feel
+P030;low;1;5;False;6;6;7;7;7;It was nice to talk to Sam
+P030;high;2;5;False;7;7;7;7;7;He asked more questions and he really wanted to understand me.
+P031;low;1;5;False;4;4;5;4;5;.
+P031;high;2;5;False;6;6;5;6;5;It was similar to the first conversation, but he asks a lot of questions

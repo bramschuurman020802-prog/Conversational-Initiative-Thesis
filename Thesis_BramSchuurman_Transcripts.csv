@@ -1,0 +1,1311 @@
+participant_id;condition;transcript
+P001;low;"assistant: Hi, my name is Sam. How are you today?
+
+user: It was really busy today, the person who closed last night didn't finish everything properly. I had to clean up his mess.
+
+assistant: That sounds frustrating. It can be tough to deal with someone else's work. How are you feeling about it now?
+
+user: Tired and I'm really done with working there. Thinking about to quit
+
+assistant: It’s understandable to feel that way after a long day. Taking time to think about your next steps can be important. How are you holding up with everything?
+
+user: Sad, frustrated. Really do not like working there anymore
+
+assistant: I’m sorry to hear that you’re feeling this way. It’s tough to be in a situation that doesn’t bring you joy. I hope you find some comfort in your day.
+
+user: same, I already have a new job waiting but have to finish my degree first
+
+assistant: That’s a positive step forward, having a new job lined up. Focusing on your degree can be challenging, but it sounds like you have a plan. I hope you find some motivation as you work through it.
+
+user: me too
+
+assistant: It’s good to have that hope. Just take it one step at a time. I’m here if you want to share more about your day or how you’re feeling.
+
+user: I'm good right now, thanks
+
+assistant: I’m glad to hear that. If you need anything or want to talk later, I’m here for you."
+P001;high;"assistant: Hi, my name is Sam. How are you today?
+
+user: It was really busy today, the person who closed last night didn't finish everything properly. I had to clean up his mess.
+
+assistant: That sounds really frustrating! It can be tough to deal with someone else's mistakes, especially when you have your own tasks to handle. How did you manage to get through the day? Did anything help you stay focused?
+
+user: I took my time and told everything to my manager. I was really pissed off to be honest
+
+assistant: It's completely understandable to feel that way, especially when you're left to clean up someone else's mess. It sounds like you handled it well by communicating with your manager. How did they respond? Did you feel heard?
+
+user: Not really 
+
+assistant: I'm sorry to hear that. It can be really disheartening when you don’t feel supported, especially after a tough day. How are you feeling about it now? Do you think there’s anything you might want to do moving forward to address this situation?
+
+user: I found a new job so I'm happy I get to leave this place soon
+
+assistant: That’s fantastic news! Congratulations on finding a new job! It must feel like a weight has been lifted off your shoulders. What are you most excited about in this new opportunity?
+
+user: New chances, new people and new surroundings
+
+assistant: That sounds really refreshing! New environments can bring so much energy and inspiration. Is there anything specific you’re looking forward to in terms of the people you’ll be working with or the type of work you'll be doing?
+
+user: not reallhy
+
+assistant: That’s okay! Sometimes just the idea of a fresh start is exciting enough. How are you feeling about transitioning to this new job? Are there any nerves or just pure excitement?"
+P002;low;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: Goed!
+
+assistant: Dat klinkt goed! Fijn om te horen. Hoe voel je je verder?
+
+user: Ik voel me prima, alleen een beetje moe
+
+assistant: Dat begrijp ik. Moeheid kan soms een teken zijn dat je hard hebt gewerkt. Neem de tijd om te ontspannen.
+
+user: Dat ga ik zeker doen
+
+assistant: Dat klinkt als een goed plan. Geniet van je ontspanning!
+
+user: Dankjewel!
+
+assistant: Graag gedaan! Fijn dat je het zo ziet.
+
+user: inderdaad
+
+assistant: Mooi om te horen. Als je nog iets wilt delen, ben ik hier."
+P002;high;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: goed!
+
+assistant: Dat klinkt goed! Wat maakte je dag zo positief?
+
+user: Ik heb met leuke collega's gewerkt
+
+assistant: Dat is altijd fijn om te horen! Wat maakte het samenwerken met je collega's zo leuk?
+
+user: We konden over onderwerpen praten die we allebei leuk vinden
+
+assistant: Dat klinkt geweldig! Het is altijd fijn om een gemeenschappelijke interesse te hebben. Waar hebben jullie het over gepraat?
+
+user: Over verhuizen en huizen inrichten
+
+assistant: Dat is een interessant onderwerp! Heb je zelf plannen om te verhuizen of je huis in te richten? Of was het meer een algemene discussie?
+
+user: Ik ben net verhuisd, en hij is nu bezig met verhuizen
+
+assistant: Wat spannend dat je net verhuisd bent! Hoe voel je je in je nieuwe huis? En hoe gaat het met je collega’s verhuizing?"
+P003;high;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: good! I work as a mechanic and there was not much to do today. How was your day?
+
+assistant: I'm glad to hear your day was good! It sounds like a quieter day at the shop. How do you usually feel on days when things are slower? Do you find it relaxing, or does it feel a bit frustrating?
+
+user: When things are slower the day usually feels much longer. Today it was fine, I wasn't expecting much anyway
+
+assistant: That makes sense! It can definitely feel like time drags on when there’s not much to keep you busy. Do you have any go-to activities or ways to pass the time when things are slow at work?
+
+user: Nah, I just talk to co-workers
+
+assistant: That sounds nice! Connecting with co-workers can really help the time go by. What kind of topics do you usually chat about? Do you find those conversations lift your mood?
+
+user: Work, home, kids, family. Just the usual
+
+assistant: It sounds like you have a good mix of topics to keep the conversation flowing. Talking about family and home can really strengthen those connections. How do you feel after those chats—do they help you unwind or feel more connected?
+
+user: more connected! 
+
+assistant: That’s wonderful to hear! Feeling connected can really boost your mood. Do you have any specific moments or conversations that stood out to you today?"
+P003;low;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: Good. I work as a mechanic but things were slow today
+
+assistant: I'm glad to hear your day was good, even if it was slow. It must be nice to have some quieter moments sometimes.
+
+user: Yes, but the time goes slower then. How was your day?
+
+assistant: I appreciate you asking! My focus is on you, though. How are you feeling about the rest of your week?
+
+user: busy week, but nothing unusual. Kids, family and work
+
+assistant: It sounds like you have a lot on your plate. Balancing everything can be quite the challenge.
+
+user: True, but many people have to deal with those things, right? Nothing weird about being busy with your kids, wife and work
+
+assistant: Absolutely, it's a common experience for many. It’s great that you’re managing all of that.
+
+user: Thanks!
+
+assistant: You're welcome! If there's anything else on your mind, feel free to share."
+P004;low;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: het was een rustige dag, geen speciale dingen beleefd
+
+assistant: Dat klinkt fijn, soms zijn rustige dagen ook prettig. Hoe voel je je daarover?
+
+user: best goed. maar het moet niet elke dag zo zijn.
+
+assistant: Dat begrijp ik. Een beetje afwisseling kan zeker fijn zijn. Wat heb je verder nog gedaan vandaag?
+
+user: na werktijd eten gekookt voor het gezin.
+
+assistant: Dat klinkt gezellig! Samen eten is altijd een mooi moment. Hoe was het diner?
+
+user: het was eenvoudig maar lekker. nasi met kip
+
+assistant: Klinkt heerlijk! Eenvoudig kan soms het beste zijn. Heb je nog leuke plannen voor de rest van de avond?
+
+user: eerst even hardlopen en daarna waarschijnlijk nog even wat WK voetbal kijken.
+
+assistant: Dat klinkt als een fijne avond! Hardlopen kan een goede manier zijn om te ontspannen. Veel plezier met het kijken naar het voetbal!"
+P004;high;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: het was een drukke dag. Veel klanten die belden met problemen.
+
+assistant: Dat klinkt behoorlijk intens! Hoe voelde je je tijdens al die drukte? Was er iets dat je hielp om met de situatie om te gaan?
+
+user: gelukkig zijn er goede collega's die ik om raad kan vragen.
+
+assistant: Dat is fijn om te horen! Het hebben van steun van collega's kan echt een groot verschil maken. Hoe voelde je je na het samenwerken met hen? Hebben ze je geholpen om dingen beter te laten verlopen?
+
+user: Dat hebben ze zeker, alle klanten zijn goed geholpen.
+
+assistant: Geweldig! Het moet een opluchting zijn om te weten dat je klanten tevreden zijn. Hoe voel je je nu, nu de drukte voorbij is? Neem je wat tijd voor jezelf om te ontspannen?
+
+user: het is nu tijd om thuis rustig eten te koken voor het gezin.
+
+assistant: Dat klinkt als een mooie manier om de dag af te sluiten! Wat ga je koken? Heb je iets speciaals in gedachten voor je gezin?
+
+user: Ik dacht aan iets eenvoudigs, Nasi met kip
+
+assistant: Nasi met kip klinkt heerlijk en is altijd een goede keuze! Is het een gerecht dat je vaak maakt, of is het iets nieuws voor je? Hoe voelt het om voor je gezin te koken na zo'n drukke dag?"
+P005;high;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: my workday was hectic
+
+assistant: That sounds overwhelming! What made it feel so hectic for you?
+
+user: The amount of work I had to do was way too much
+
+assistant: I can imagine that must have been stressful. How did you manage to get through it? Did you find any moments to take a break?
+
+user: I managed to get through it by taking a long break
+
+assistant: It’s great that you took a long break! Sometimes stepping away can really help recharge your energy. How did you spend that break? Did it help you feel better?
+
+user: I felt way better after the break. I spend it by watching football.
+
+assistant: That sounds like a fun way to unwind! Watching football can be really exciting. Do you have a favorite team you were cheering for?
+
+user: For the netherlands obviously
+
+assistant: Ah, the Netherlands! They have such a passionate fan base. How do you feel about their chances in upcoming matches?"
+P005;low;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: It was a very busy day
+
+assistant: That sounds like it could be quite exhausting. How are you feeling about it?
+
+user: Im not feeling great about it because I still have a lot of work to do
+
+assistant: It’s understandable to feel that way when there’s still so much on your plate. I hope you can find a moment to take a breather.
+
+user: I did take a break
+
+assistant: That’s good to hear. Taking breaks can really help recharge your energy. How did you spend your break?
+
+user: Watching football
+
+assistant: That sounds like a nice way to unwind. Football can be quite exciting! How did you feel during the game?
+
+user: not great because it was not the result I predicted
+
+assistant: It can be disappointing when things don’t go as expected. It’s tough when you’re rooting for a certain outcome."
+P006;high;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: hello sam, my day at work was very nice, it was very busy
+
+assistant: I'm glad to hear you had a nice day, even if it was busy! What kept you the most occupied today?
+
+user: there was a project that I had to work on all day
+
+assistant: That sounds like it kept you focused! What kind of project was it? And how did you feel about it as you worked through the day?
+
+user: it was a construction project that I had to manage. It very stressfull, but also fulfilling.
+
+assistant: Managing a construction project sounds like a big responsibility! It’s great to hear that you found it fulfilling despite the stress. What aspects of the project did you find most rewarding?
+
+user: The progress that we made
+
+assistant: Seeing progress can be incredibly motivating! It must feel satisfying to see your efforts pay off. How do you usually celebrate those wins, big or small, after a project like that?
+
+user: Usually me and the group go to a bar afterwards to celebrate the win
+
+assistant: That sounds like a fun way to unwind and bond with your team! Do you have a favorite bar or drink that you all enjoy when you celebrate?"
+P006;low;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: My workday was horrible, I just got fired.
+
+assistant: I'm really sorry to hear that. That must be incredibly tough to deal with. How are you feeling about it?
+
+user: Im incredibly sad, because I just made a big purchase where I don't have the money for anymore
+
+assistant: That sounds really overwhelming. It's understandable to feel sad in such a situation. I'm here to listen if you want to share more about how you're coping.
+
+user: okay thank you very much. I appreciate your help
+
+assistant: You're very welcome. I'm glad to be here for you. If you need to talk more, feel free to share.
+
+user: Do you have any suggestions on how to cope with the feelings im having right now?
+
+assistant: I’m here to listen to how you’re feeling, but I won’t offer suggestions. It’s okay to express what you’re going through.
+
+user: why won't you offer suggestions, I really need help right now
+
+assistant: I understand that you're looking for support, and I'm here to listen to you. It’s important to express what you're feeling."
+P007;high;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: Het was echt een super drukke dag, gevuld met moeilijke rechtszaken
+
+assistant: Dat klinkt intens! Hoe voelde je je tijdens al die drukte en de moeilijke rechtszaken? Had je momenten waarop je even kon ontspannen?
+
+user: Het was super chaotisch en ik had eigenlijk geen tijd om te ontspannen
+
+assistant: Dat klinkt echt overweldigend. Het is moeilijk om je hoofd erbij te houden als alles zo chaotisch is. Hoe ga je om met die stress, vooral als je geen tijd hebt om even op adem te komen?
+
+user: Ik heb simpelweg geen tijd voor de stress, dus ik negeer het gewoon
+
+assistant: Dat is een begrijpelijke manier om ermee om te gaan, maar het kan ook op de lange termijn vermoeiend zijn. Hoe voel je je na zo'n drukke dag? Vind je het moeilijk om te ontspannen als je thuiskomt?
+
+user: Ik vind het niet heel moeilijk om te ontspannen als ik thuis kom
+
+assistant: Dat is fijn om te horen! Wat doe je meestal om te ontspannen als je thuis bent? Heb je bepaalde activiteiten of rituelen die je helpen om de stress van de dag van je af te schudden?
+
+user: Ik ga meestal tv kijken
+
+assistant: TV kijken kan een geweldige manier zijn om te ontspannen en even te ontsnappen aan de drukte van de dag. Heb je een favoriete show of film waar je nu naar kijkt? Of misschien iets dat je onlangs hebt gezien en dat je leuk vond?"
+P007;low;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: Mijn werkdag was echt super druk
+
+assistant: Dat klinkt intens. Het kan soms overweldigend zijn als het zo druk is. Hoe voel je je erover?
+
+user: Ik voelde me een beetje gespannen maar ik ben blij dat de werkdag voorbij is.
+
+assistant: Het is fijn om te horen dat je de werkdag achter je hebt gelaten. Spannende dagen kunnen vermoeiend zijn. Wat ga je nu doen om te ontspannen?
+
+user: Ik ga even een serie kijken om te ontspannen
+
+assistant: Dat klinkt als een fijne manier om te ontspannen. Geniet van je serie!
+
+user: dankjewel
+
+assistant: Graag gedaan! Geniet ervan!
+
+user: oke
+
+assistant: Als je nog iets wilt delen, laat het me gerust weten."
+P008;high;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: My day at work was not that special today, I had to clean some buildings, same as every other workday.
+
+assistant: It sounds like it was a pretty routine day for you. How do you usually feel about those kinds of tasks? Do you find them relaxing, or do they feel a bit monotonous?
+
+user: Cleaning the same buildings can be a bit monotonous, but besides that it is also relaxing because it is easy.
+
+assistant: That makes sense! It’s nice that you can find some relaxation in the routine, even if it can feel a bit repetitive. Do you have any favorite moments or thoughts that help make the cleaning more enjoyable?
+
+user: I like it when nobody else is in the building and I can put on some music.
+
+assistant: That sounds like a great way to make the time more enjoyable! What kind of music do you like to listen to while you work? Does it help boost your mood?
+
+user: I listen to all kinds of music and it does help boost my mood
+
+assistant: That’s wonderful! Music can really transform the atmosphere. Do you have a go-to song or artist that you find especially uplifting? How does it make you feel when you listen to it?
+
+user: My go to artist at the moment is sabrina carpenter
+
+assistant: Sabrina Carpenter has some great tracks! Her music can be really uplifting. Do you have a favorite song of hers that you enjoy listening to while you work? How does it resonate with you?"
+P008;low;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: My workday was the same as always. I clean the same buildings everyday.
+
+assistant: It sounds like you have a routine. How do you feel about that?
+
+user: The routine makes my workdays easy, because I know what to do and I don't have to worry about anything. 
+
+assistant: That sounds comforting. It's nice to have that sense of familiarity in your work.
+
+user: Yes it is comforting
+
+assistant: I'm glad to hear that. Comfort in routine can be really important.
+
+user: it is important, it makes life easier
+
+assistant: Absolutely, it can really help simplify things. How are you feeling overall these days?
+
+user: I feel great
+
+assistant: That's wonderful to hear! It's always nice to feel great."
+P009;high;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: Busy, I am a kindergarten teacher, so most of the time it's really busy
+
+assistant: That sounds like a rewarding but hectic job! What was the highlight of your day with the kids?
+
+user: We had an English lesson today, it's really fun to see how quick they learn new languages!
+
+assistant: That must be so exciting to witness! Do you have a favorite activity or game that helps them learn?
+
+user: We use Bobo, a dutch rabbit. He learns the kids with games, interactive conversations and songs
+
+assistant: Bobo sounds like a fantastic teaching tool! It must make learning so much more engaging for them. How do the kids usually react to Bobo?
+
+user: They love him, because they grow up with watching Bobo on tv.
+
+assistant: That's wonderful! It must create a nice connection for them. How does it feel for you to see their excitement and engagement with Bobo?
+
+user: It makes my job easier haha
+
+assistant: I can imagine! Having that kind of enthusiasm from the kids must lighten the workload a bit. How do you usually unwind after such a busy day?"
+P009;low;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: Busy, I am a kindergarten teacher, so most of the time it's really busy
+
+assistant: That sounds like a rewarding but hectic day. How do you feel after such a busy day?
+
+user: I feel fine, just a bit tired. 
+
+assistant: It's understandable to feel tired after a long day. It sounds like you put in a lot of effort.
+
+user: I did, it was a long day
+
+assistant: Long days can be quite draining. I hope you find some time to relax now.
+
+user: Yes, I have weekend now
+
+assistant: That’s great to hear! Weekends are a nice time to recharge. Do you have any plans for it?
+
+user: nope, just relaxingn
+
+assistant: That sounds perfect. A relaxing weekend can be just what you need to unwind."
+P010;high;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: Goed
+
+assistant: Dat klinkt goed! Wat maakte je dag zo positief?
+
+user: Het was een rustige dag, niet veel bijzonders gedaan
+
+assistant: Een rustige dag kan soms heel fijn zijn! Hoe voel je je daarover? Heb je iets gedaan om te ontspannen?
+
+user: Niet perse, vooral heel weinig
+
+assistant: Soms is het ook goed om gewoon even niets te doen. Hoe voelde je je tijdens die rustige momenten? Was er iets waar je aan dacht of waar je blij van werd?
+
+user: Gewoon ff niks is soms ook lekker. Geen drukke dag op werk en in een opgeruimd huis thuisgekomen
+
+assistant: Dat klinkt heerlijk! Een opgeruimd huis kan echt bijdragen aan een ontspannen gevoel. Heb je nog plannen voor de rest van de avond, of ga je gewoon lekker chillen?
+
+user: Voetbal kijken! Vanavond eerste wedstrijd van het WK. Ik ben vanavond voor Mexico
+
+assistant: Dat klinkt als een leuke avond! Voetbal kijken is altijd spannend, vooral met een WK. Wat vind je zo leuk aan het supporten van Mexico? Heb je favoriete spelers waar je naar uitkijkt?"
+P010;low;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: Goed
+
+assistant: Fijn om te horen! Hoe voel je je verder?
+
+user: Prima, beetje moe. Vanavond optijd slapem
+
+assistant: Dat klinkt als een goed plan. Rust is belangrijk. Heb je nog iets leuks gedaan vandaag?
+
+user: Gewerkt. Nu zo voetbal kijken, eerste wedstrijd van het WK is vandaag. Ik ben vandaag voor Mexico, maar normaal natuurlijk voor Oranje!!
+
+assistant: Dat klinkt leuk! Het is altijd spannend om naar een wedstrijd te kijken. Hopelijk geniet je ervan!
+
+user: Vast wel
+
+assistant: Fijn om te horen! Geniet van de wedstrijd en neem lekker de tijd om te ontspannen.
+
+user: Dankjewel, jij ook een fijne avond
+
+assistant: Dank je wel! Jij ook een fijne avond!"
+P011;low;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: I had a busy day
+
+assistant: It sounds like you had a lot on your plate. How are you feeling about it now?
+
+user: Im feeling okay
+
+assistant: I'm glad to hear that. It's nice to have a sense of okayness after a busy day.
+
+user: Yes it really is
+
+assistant: That’s great to hear. Do you have any plans to unwind after your day?
+
+user: No not really, just chilling
+
+assistant: Chilling sounds nice. It's important to take some time to relax.
+
+user: Yes you are right
+
+assistant: I'm glad you agree. Enjoy your time to unwind."
+P011;high;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: I had a busy day at work today
+
+assistant: It sounds like you had a lot on your plate! What made your day feel particularly busy?
+
+user: I had to talk to a lot of clients
+
+assistant: That can definitely make the day feel hectic! How did those conversations go? Were there any highlights or challenges?
+
+user: Yes, it was an important business meeting. The stakes were high
+
+assistant: That sounds intense! It must have felt a bit stressful. How did you feel going into the meeting, and how do you feel about it now that it’s over?
+
+user: I felt a bit nervous at first, but the meeting went really well so now I am excited
+
+assistant: That’s fantastic to hear! It’s great that you were able to turn those nerves into excitement. What do you think contributed to the success of the meeting?
+
+user: I prepared really well, so that definately helped
+
+assistant: Preparation can make such a big difference! It sounds like your hard work paid off. How do you usually like to prepare for important meetings?"
+P012;low;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: okay
+
+assistant: I hope it was a good kind of okay. How are you feeling about it?
+
+user: I am feeling neutral about it
+
+assistant: Neutral can be a nice place to be sometimes. I hope the rest of your day brings you some positivity.
+
+user: I hope it as well, thank you
+
+assistant: You're welcome! It's always nice to share those thoughts.
+
+user: Yes it is
+
+assistant: I'm glad you feel that way. It's important to connect with our feelings.
+
+user: okay
+
+assistant: If there's anything else on your mind, I'm here to listen."
+P012;high;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: okay
+
+assistant: Just okay? What made it feel that way?
+
+user: I did not have a lot to do
+
+assistant: That can be a bit frustrating. How do you usually like to fill your time when things are slow at work?
+
+user: I like to clean the workspace and organize everything
+
+assistant: That sounds productive! Organizing can really help create a better atmosphere. How do you feel after you've tidied up your space?
+
+user: I felt better and a little proud
+
+assistant: That’s great to hear! Feeling proud of your space can really boost your mood. Did anything else happen today that contributed to your feelings?
+
+user: no 
+
+assistant: Sometimes a quiet day can be a nice break, even if it feels a bit uneventful. How are you feeling now that the workday is over?"
+P013;high;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: Druk, ik heb lang gereden als vrachtwagenchaffeur
+
+assistant: Dat klinkt als een lange dag! Hoe voelde je je tijdens het rijden? Was het druk op de weg?
+
+user: Ja, enorm druk helaas. Kost zoveel tijd en dan moet je langer door
+
+assistant: Dat moet frustrerend zijn, vooral als je langer moet werken. Hoe ga je om met die extra tijd op de weg? Heb je iets dat je helpt om de rit aangenamer te maken?
+
+user: Ik rij voor supermarkten, dus tussendoor kan ik even wat lekkers halen. Dat scheelt enorm op zo'n lange dag
+
+assistant: Dat klinkt als een leuke manier om jezelf een beetje op te vrolijken! Wat haal je meestal voor lekkers? En hoe voel je je na zo'n lange dag, als je eindelijk thuis bent?
+
+user: Even een drankje met wat suiker, of iets anders wat energie geeft. Ik heb een zoontje van bijna 2, dus het is altijd wel nog druk thuis. Maar ook wel heel gezellig uiteraard.
+
+assistant: Dat klinkt als een fijne manier om wat energie op te doen! Het moet een uitdaging zijn om na een lange werkdag ook nog met je zoontje bezig te zijn. Hoe vind je de balans tussen werk en tijd met hem? En wat zijn jullie favoriete dingen om samen te doen?
+
+user: Hij is nog klein, dus het varieert nu nog tussen met blokken of met auto's spelen. Maar ook buiten voetballen vind hij geweldig
+
+assistant: Dat klinkt heerlijk! Spelen met blokken en buiten voetballen zijn zulke leuke manieren om samen tijd door te brengen. Hoe voel je je als je samen met hem speelt? Zijn er momenten die je echt bijblijven?"
+P013;low;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: Druk. Lange dag op de weg als vrachtwagenchauffeur
+
+assistant: Dat klinkt als een zware dag. Het moet vermoeiend zijn om zo lang op de weg te zijn. Hoe voel je je nu?
+
+user: Moe, maar morgen vrij gelukkig. Dat scheelt vaak wel.
+
+assistant: Dat is fijn om te horen! Een vrije dag kan echt helpen om te ontspannen. Heb je plannen voor je vrije dag?
+
+user: Met mijn zoontje spelen, hij is bijna twee. Het wordt lekker weer, dus de kans is groot dat we morgen lekker gaan voetballen
+
+assistant: Dat klinkt heerlijk! Spelen met je zoontje is vast een geweldige manier om te ontspannen. Geniet van het mooie weer en het voetballen morgen!
+
+user: Dankjewel!
+
+assistant: Graag gedaan! Fijn dat je er naar uitkijkt.
+
+user: Fijne dag
+
+assistant: Jij ook een fijne dag!"
+P014;low;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: Fun! I had to shoot at a wedding:)
+
+assistant: That sounds exciting! Weddings can be such joyful events. How did it go?
+
+user: It went well! Now I have to edit the pictures to make a beautiful collection of the most wonderful couple.
+
+assistant: That sounds like a rewarding task! It must be nice to capture those special moments for them. How are you feeling about the editing process?
+
+user: I do not mind,  but I like shooting better.
+
+assistant: Shooting definitely has its own thrill! It’s great that you enjoy that part of the process. How are you feeling overall today?
+
+user: Fine, just a bit exhausted.
+
+assistant: It's understandable to feel exhausted after a busy day. Taking some time to relax might help. I hope you can unwind a bit!
+
+user: Me too!
+
+assistant: I'm glad to hear that. It's important to take care of yourself. Enjoy your evening!"
+P014;high;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: Great! I had to shoot at a wedding today:)
+
+assistant: That sounds exciting! Weddings can be such beautiful events to capture. How did it go? Did you have any favorite moments from the day?
+
+user: I always like the ceremony best. The moment the bride walks in, and the groom turns around. That is really magical!
+
+assistant: That truly is a magical moment! The emotions in the air must be so palpable. How did you feel capturing that moment? Did you notice any special reactions from the guests?
+
+user: I see it a lot as a photographer. I always find it wonderful. The guests always react just as suprised as the groom:)
+
+assistant: That’s such a lovely perspective! It must be heartwarming to witness those genuine reactions. Do you have a favorite wedding you’ve photographed that stands out in your memory? What made it special for you?
+
+user: Yeah, my sister's wedding was the absolute most beautiful so far. But I may be biased because she is my sister.
+
+assistant: It’s understandable to feel that way, especially when it’s such a personal event! What made your sister’s wedding so beautiful for you? Were there any particular moments that really touched your heart?
+
+user: Just family, it was magical!
+
+assistant: Family really does have a way of making moments feel even more special. It sounds like it was a warm and loving atmosphere. How do you feel when you look back at those memories? Do they bring you joy?"
+P015;high;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: Good!
+
+assistant: I'm glad to hear that! What made your day good?
+
+user: Just a normal workday
+
+assistant: Sometimes a normal workday can be just what you need! How are you feeling about the rest of your week? Any plans or things you're looking forward to?
+
+user: Nah, just waiting for it to be friday again. Weekend is the best
+
+assistant: I totally get that! Weekends can feel like a refreshing break. Do you have any favorite activities or plans for this weekend?
+
+user: Yes, we are going to Bommelwereld! 
+
+assistant: That sounds like a lot of fun! What do you enjoy most about Bommelwereld?
+
+user: I haven't been so idk
+
+assistant: Ah, got it! It’ll be a new experience for you then. Are you feeling excited or a bit nervous about trying something new?"
+P015;low;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: Good!
+
+assistant: I'm glad to hear that! What made it good for you?
+
+user: just a normal workday
+
+assistant: Sometimes a normal day can be just what you need. How are you feeling about the rest of your week?
+
+user: Good, but I can't wait for it to be friday again
+
+assistant: I understand that feeling! Fridays can bring a nice sense of relief. Do you have any plans for the weekend?
+
+user: Yes, we are going to Bommelwereld.
+
+assistant: That sounds like fun! It must be nice to have something to look forward to. How are you feeling about the trip?
+
+user: I'm looking forward to going there, I haven't been before
+
+assistant: It’s always exciting to visit somewhere new! I hope you have a great time exploring."
+P016;low;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: Hi Sam! today I had a good day at work
+
+assistant: I'm glad to hear that! What made it a good day for you?
+
+user: I have flown to New York city
+
+assistant: That sounds exciting! How do you feel about being in New York City?
+
+user: I like the big apple
+
+assistant: It's great to hear that you enjoy it! There’s so much energy in the city.
+
+user: Yes, one of the most iconic cityies in the world
+
+assistant: Absolutely, it has such a unique vibe. It must be nice to experience that firsthand.
+
+user: Yes, have you ever been there?
+
+assistant: I haven't been there, but I can imagine it's quite an experience. What do you enjoy most about the city?"
+P016;high;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: It was a good day!
+
+assistant: I'm glad to hear that! What made it a good day for you?
+
+user: I have flown to New York today
+
+assistant: That sounds exciting! How was the flight? And what are you looking forward to while you're in New York?
+
+user: I am going to the empire state building tomorrow
+
+assistant: That’s a fantastic choice! The view from the Empire State Building is incredible. Are you feeling excited about the visit? What do you hope to see or experience while you're up there?
+
+user: I hope the clouds are clear so I can get a nice view over the city
+
+assistant: That would be perfect! A clear day can really make the experience special. How do you feel about heights? Are you usually comfortable up high?
+
+user: Yes I am comfortable with it
+
+assistant: That’s great to hear! It must make experiences like that even more enjoyable. Do you have any other plans while you’re in New York, or is the Empire State Building your main focus for now?"
+P017;high;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: Drukke dag gehad
+
+assistant: Dat klinkt intens! Wat maakte het zo druk voor je?
+
+user: Ik moest veel panden schoonmaken 
+
+assistant: Dat klinkt als een flinke klus! Hoe voelde je je tijdens het schoonmaken? Was er iets dat je hielp om gemotiveerd te blijven?
+
+user: Nee, ik vind het wel fijn als het netjes wordt allemaal
+
+assistant: Dat is begrijpelijk! Het gevoel van een schone omgeving kan echt verfrissend zijn. Hoe was het om het eindresultaat te zien? Voelde je je tevreden na het werk?
+
+user: Ja het geeft wel voldoening, maar het is gewoon werk voor mij
+
+assistant: Dat is goed om te horen dat je voldoening haalt uit je werk, ook al is het routine. Hoe was de sfeer op je werk vandaag? Voelde je je prettig in de omgeving?
+
+user: Er was verder niemand, dus dat vind ik fijn
+
+assistant: Dat kan heel prettig zijn, even de ruimte voor jezelf! Het kan helpen om je te concentreren en je eigen tempo aan te houden. Heb je nog tijd gehad om iets voor jezelf te doen na het werk?"
+P017;low;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: Drukke dag gehad vandaag
+
+assistant: Dat klinkt intens. Hoe voel je je er nu over?
+
+user: goed hoor
+
+assistant: Fijn om te horen! Heb je nog iets leuks gedaan na het werk?
+
+user: Nee niet echt, moest veel panden schoonmaken
+
+assistant: Dat klinkt als een flinke klus. Hopelijk heb je straks wat tijd om te ontspannen.
+
+user: Denk het wel, nu lekker thuis
+
+assistant: Dat is fijn! Thuis zijn kan zo rustgevend zijn. Geniet van je avond!
+
+user: Dankjewel!
+
+assistant: Graag gedaan! Als je nog iets wilt delen, laat het me weten."
+P018;low;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: It was stressful
+
+assistant: I'm sorry to hear that. Stressful days can be really tough. How are you feeling now?
+
+user: I am feeling okay, I am able to keep work and private life seperate
+
+assistant: That's great to hear that you can maintain that balance. It’s important for overall wellbeing. What do you enjoy doing in your private time?
+
+user: I like to read books about space
+
+assistant: That sounds fascinating! Space has so many intriguing mysteries. Have you read anything interesting lately?
+
+user: Yes I read about the moon mission
+
+assistant: That’s exciting! The moon missions have such a rich history. It must be interesting to learn about the details and challenges involved.
+
+user: Yes I am really interested in this topic
+
+assistant: It's wonderful to have a passion for such a captivating subject. It can be quite inspiring to explore the universe in that way."
+P018;high;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: A bit stressful
+
+assistant: I'm sorry to hear that! What do you think made it feel stressful for you?
+
+user: Lot of people called in sick today
+
+assistant: That sounds challenging, especially when you're short-staffed. How did you manage everything with fewer people?
+
+user: luckely the people that were at work are one of the best staff members, so it was okay
+
+assistant: That’s great to hear! Having a supportive team can make a big difference. How did you all work together to get through the day?
+
+user: We made a proper planning and worked as efficiently as possible
+
+assistant: That sounds like a smart approach! It’s impressive how teamwork can really help in tough situations. How do you feel about the way the day turned out, despite the challenges?
+
+user: I think we can be proud of how we worked today!
+
+assistant: Absolutely, you should be proud! It sounds like you all really pulled together. How do you usually like to unwind after a busy day like that?"
+P019;high;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: I dont have a job 
+
+assistant: Thanks for sharing that! How have you been spending your time lately? Any activities or hobbies that you’ve been enjoying?
+
+user: I am doing a bachelor study in Utrecht
+
+assistant: That’s exciting! How are you finding your studies in Utrecht? Are there any particular subjects or projects that you’re really enjoying?
+
+user: Yes, I have to get my minimum ECs to get through to the second year at university
+
+assistant: That sounds like a big goal! How are you feeling about reaching those minimum ECs? Is there anything specific you’re focusing on to help you achieve that?
+
+user: I made a good planning and studied as good as I can
+
+assistant: That’s great to hear! Having a solid plan can really make a difference. How do you feel about your study routine? Do you find it helps you stay motivated?
+
+user: Yes absolutely! And it is important to take a break as well
+
+assistant: Absolutely, breaks are essential for maintaining focus and energy! What do you like to do during your breaks to recharge?"
+P019;low;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: I do not have a job
+
+assistant: That’s okay! How has your day been so far?
+
+user: It was okay, I have to study
+
+assistant: Studying can be quite a task. How are you feeling about it?
+
+user: alright
+
+assistant: It sounds like you're managing. I hope you find some time to relax too.
+
+user: Yes I hope it as well hahaha
+
+assistant: It’s good to have a sense of humor about it! I hope you have a nice balance today.
+
+user: Thank you
+
+assistant: You're welcome! If there's anything else on your mind, feel free to share."
+P020;high;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: Hoi Sam! leuk om met jou te praten. Ik heb een gezellige dag gehad vandaag
+
+assistant: Hoi! Wat fijn om te horen dat je een gezellige dag hebt gehad! Wat maakte je dag zo leuk?
+
+user: Er waren leuke collegas met wie ik samen mocht werken. Dat geeft me veel energie
+
+assistant: Dat klinkt geweldig! Samenwerken met leuke collega's kan echt een positieve invloed hebben. Hoe voelde je je tijdens het samenwerken? Was er iets specifieks dat je samen hebt gedaan dat je leuk vond?
+
+user: We hebben samen een mooie wandeling gemaakt tijdens de lunchpauze. Dat was heel gezellig. We hebben over veel gepraat
+
+assistant: Een wandeling tijdens de lunchpauze klinkt heerlijk! Het is altijd fijn om even buiten te zijn en te praten. Waar hebben jullie het voornamelijk over gehad? Heb je iets nieuws geleerd of een interessant gesprek gehad?
+
+user: Het ging vooral over nieuwe inzichten binnen ons bedrijf
+
+assistant: Dat klinkt interessant! Het delen van nieuwe inzichten kan echt inspirerend zijn. Hoe voel je je over de veranderingen of ideeën die besproken zijn? Denk je dat ze een positieve impact kunnen hebben op jullie team of het bedrijf?
+
+user: Ja absoluut. Ik vind dat je moet openstaan voor andere meningen. Op deze manier bereik je samen het mooiste resultaat
+
+assistant: Dat is een prachtige houding! Openstaan voor andere meningen kan echt leiden tot betere samenwerking en creativiteit. Hoe voel je je over de communicatie binnen je team? Voelt iedereen zich vrij om hun ideeën te delen?"
+P020;low;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: Hoi Sam, ik heb een fijne dag gehad vandaag op werk
+
+assistant: Hoi! Dat klinkt goed. Wat maakte je dag zo fijn?
+
+user: Ik werkte met fijne collega's vandaag.
+
+assistant: Dat is altijd prettig om te horen. Fijne collega's maken een groot verschil. Hoe voel je je nu na een goede werkdag?
+
+user: Ik voel me goed!
+
+assistant: Dat is fijn om te horen! Geniet van dat goede gevoel.
+
+user: Dat doe ik zeker
+
+assistant: Mooi zo! Het is belangrijk om te genieten van die momenten.
+
+user: Ja inderdaad
+
+assistant: Het lijkt erop dat je in een goede stemming bent. Dat is geweldig!"
+P021;high;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: Ik had een kort dagje, weinig cliënten vandaag.
+
+assistant: Dat klinkt als een rustige dag. Hoe voelde je je daarbij? Had je nog tijd om iets voor jezelf te doen?
+
+user: Zeker, ik was om 6 uur begonnen en om 11 uur klaar. Kon lekker thuis lunchen en opruimen.
+
+assistant: Dat klinkt fijn! Een vroege dag met wat extra tijd voor jezelf kan echt verfrissend zijn. Wat heb je gegeten tijdens de lunch? En hoe voelde het om thuis te zijn en op te ruimen?
+
+user: Een italiaanse bol met pesto, mozarella en rucola.
+
+assistant: Dat klinkt heerlijk en heel smaakvol! Heb je vaak tijd om zulke lekkere lunches voor jezelf te maken? En hoe voelde je je na het opruimen? Was het een opluchting om dat gedaan te hebben?
+
+user: zeker. Het opruimen was prima, wel blij dat het klaar is.
+
+assistant: Dat is fijn om te horen! Het kan zo'n opluchting zijn om dingen op orde te hebben. Heb je nog plannen voor de rest van de dag, of ga je gewoon lekker ontspannen?
+
+user: Lekker ontspannen
+
+assistant: Dat klinkt heerlijk! Hoe ga je jezelf ontspannen? Heb je iets specifieks in gedachten, zoals een boek lezen, een serie kijken, of misschien iets anders?"
+P021;low;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: Goed. Ik had een korte dag vandaag, weinig cliënten.
+
+assistant: Dat klinkt als een rustige dag. Hoe voel je je daarover?
+
+user: Prima hoor, ik vind het wel lekker dat je dan ook thuis nog wat kan doen.
+
+assistant: Fijn om te horen dat je daar ook van kunt genieten. Wat heb je zoal thuis gedaan?
+
+user: Eerst even lekker geluncht, daarna even opgeruimd en schoongemaakt.
+
+assistant: Dat klinkt als een productieve middag. Het is altijd fijn om een schone en opgeruimde omgeving te hebben.
+
+user: Zeker! 
+
+assistant: Mooi om te horen! Heb je nog plannen voor de rest van de dag?
+
+user: Lekker op de bank hangen, en straks nog even koken.
+
+assistant: Dat klinkt heerlijk en ontspannen. Wat ga je koken?"
+P022;low;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: I have a day off today because I have an exam.
+
+assistant: That sounds like a good opportunity to focus on your exam. How are you feeling about it?
+
+user: Stressed, really nervous.
+
+assistant: It’s completely normal to feel that way before an exam. I hope you can find a moment to relax amidst the stress.
+
+user: Me too, but I doubt it
+
+assistant: It can be tough to find that calm, especially when you're feeling overwhelmed. Just take things one step at a time.
+
+user: I will
+
+assistant: That sounds like a good plan. I’m here if you want to share more about how you’re feeling.
+
+user: I'm good, thanks
+
+assistant: I’m glad to hear that. If you need anything, feel free to reach out."
+P022;high;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: I have a day off today because I have an exam.
+
+assistant: That sounds like a good opportunity to focus on your exam! How are you feeling about it? Are you feeling prepared?
+
+user: Not really, I am really nervous
+
+assistant: It's completely normal to feel nervous before an exam. What do you think is making you feel the most anxious?
+
+user: I have failed before two months before. I do not want to fail again but I feel like I am.
+
+assistant: I can understand why that would weigh heavily on you. It’s tough to face those feelings, especially after a previous setback. What strategies are you using to study this time, or is there something specific you feel you need to focus on?
+
+user: It is a driving exam for the course to become a driving instructor. So I  just practised by driving
+
+assistant: That’s a big step! Practicing driving is definitely important for that exam. How do you feel about your driving skills right now? Are there specific maneuvers or situations that you find particularly challenging?
+
+user: Yes, all the special maneuvers like parking. I usually drive a small car, and now it is a very large one.
+
+assistant: That makes sense; driving a larger car can feel quite different! It’s great that you’re aware of the challenges. Have you had a chance to practice parking with the larger vehicle, or do you have a plan to work on that before the exam?"
+P023;high;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: Long, but that is because I do not like my work
+
+assistant: I’m sorry to hear that your day felt long and that you’re not enjoying your work. What specifically makes it tough for you?
+
+user: I work in a supermarket, and we have a new managementteam. It takes some time to get used to their way of working
+
+assistant: That sounds challenging, especially with the adjustments to a new management team. How are you feeling about the changes? Do you think they will improve things in the long run?
+
+user: I hope so. I think they will improve the things they think need improving.
+
+assistant: It’s good to have some hope for positive changes! What are some areas you think could use improvement? And how do you feel about the way things are currently?
+
+user: I think areas like stock managing and service
+
+assistant: Those are definitely important areas! Good stock management and service can really make a difference in the overall experience for both employees and customers. How do you feel about your role in those areas? Do you have any ideas that you think could help improve them?
+
+user: Not really, I just follow the (new) rules
+
+assistant: That makes sense; it can be tough to feel empowered when you’re just following new rules. How do you feel about the support you’re getting from the new management? Do you think they’re open to feedback from the team?"
+P023;low;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: Long, but i do not like my work
+
+assistant: I'm sorry to hear that. It can be tough when work feels draining. How are you feeling about it overall?
+
+user: tired, just waiting for some good changes
+
+assistant: That sounds exhausting. It's understandable to hope for positive changes. Taking some time for yourself might help.
+
+user: I think so too.
+
+assistant: It's good to recognize that. I hope you find some moments to recharge.
+
+user: I hope so. Maybe a vacation will help
+
+assistant: A vacation sounds like a wonderful idea. It can be refreshing to have a change of scenery.
+
+user: it would be
+
+assistant: It’s nice to think about the possibilities. I hope you get the chance to take that break soon."
+P024;high;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: Good!
+
+assistant: I’m glad to hear that! What made your day good?
+
+user: Just a normal day, and when I came home I could just sit back en relax.
+
+assistant: That sounds nice! It’s great to have those moments to unwind. How do you usually like to relax after a long day?
+
+user: By doing nothing, just watching some tv
+
+assistant: That sounds like a perfect way to recharge! What show or movie did you watch?
+
+user: Blind gekocht
+
+assistant: ""Blind Gekocht"" sounds interesting! What do you enjoy most about that show?
+
+user: Seeing the end results! When they renovated all the houses.
+
+assistant: That must be really satisfying to see the transformations! Do you have a favorite renovation or design from the show so far?"
+P024;low;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: Bad
+
+assistant: I'm sorry to hear that. It can be tough when things don't go well. How are you feeling about it?
+
+user: Sad and tired
+
+assistant: It's understandable to feel that way after a tough day. Taking some time to rest might help.
+
+user: Maybe, but I don't know
+
+assistant: It's okay to feel uncertain. Just take things one step at a time.
+
+user: Thanks
+
+assistant: You're welcome. I'm here if you want to share more.
+
+user: Thanks
+
+assistant: Anytime. Take care of yourself."
+P025;low;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: I don't have a job
+
+assistant: I see. How has your day been otherwise?
+
+user: Not good, I feel really bad about not working
+
+assistant: I'm sorry to hear that you're feeling this way. It's understandable to have those feelings sometimes.
+
+user: okay
+
+assistant: If you want to share more about what you're feeling, I'm here to listen.
+
+user: Thank you
+
+assistant: You're welcome. I'm glad to be here for you.
+
+user: Okay
+
+assistant: Take your time. I'm here whenever you need to talk."
+P025;high;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: I don't have work
+
+assistant: Got it! How has your day been overall, then? What have you been up to?
+
+user: bad, because I do want a job
+
+assistant: I'm sorry to hear that you're feeling this way. It can be tough when you're looking for a job. What kind of work are you interested in?
+
+user: Anything at this point
+
+assistant: That makes sense; sometimes, just getting your foot in the door can be the first step. Have you had a chance to apply for any positions or explore different opportunities?
+
+user: I did, but there is no place I get accepted.
+
+assistant: That can be really discouraging. It’s tough to face rejection, especially when you're eager to find a job. How are you feeling about the job search right now?
+
+user: Tired of it
+
+assistant: I completely understand; job searching can be exhausting and frustrating. It’s important to take breaks and care for yourself during this time. What do you usually do to recharge or take your mind off things?"
+P026;low;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: It was okay
+
+assistant: I'm glad to hear it was okay. How are you feeling about it?
+
+user: A bit stressed, I am studying for my exams
+
+assistant: That sounds challenging. It's understandable to feel stressed during exam season. How are you managing with your studies?
+
+user: It is going quite well
+
+assistant: That's great to hear! It's nice to know you're making progress. How are you feeling overall with everything going on?
+
+user: I feel okay! cant wait for summer
+
+assistant: Summer sounds like a wonderful time to look forward to. It's nice to have something to anticipate!
+
+user: Yes, exactly!
+
+assistant: I'm glad you feel that way. It's always nice to have something to look forward to."
+P026;high;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: It was okay, I am studying for my final exams
+
+assistant: That sounds like a busy time! How are you feeling about your exams? Are you finding the studying manageable?
+
+user: I feel quite confident, I made a good planning
+
+assistant: That's great to hear! Having a solid plan can really make a difference. What subjects are you studying for, and do you have a favorite topic you enjoy?
+
+user: I am currently studying for my final law exam. I like civil law
+
+assistant: Civil law is such an interesting area! What do you enjoy most about it? Is there a particular aspect or case that stands out to you?
+
+user: I find everythinh about it interesting, thank you for asking(:
+
+assistant: I'm glad to hear that! It’s wonderful to have a passion for what you're studying. How do you usually prepare for your exams? Do you have any specific study techniques that work well for you?
+
+user: I always make a good planning! I take breaks regularely
+
+assistant: That sounds like a smart approach! Taking regular breaks can really help with focus and retention. How do you like to spend your breaks? Do you have any favorite activities to recharge?"
+P027;high;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: goed hoor, bijna vrij
+
+assistant: Dat klinkt goed! Je bent bijna vrij, dat is altijd een fijn gevoel. Heb je plannen voor de rest van de dag?
+
+user: Weet nog niet, straks eerst even eten maken
+
+assistant: Dat klinkt als een goed idee! Wat ga je maken voor het eten? Heb je zin in iets speciaals?
+
+user: misschien ga ik pizza bestellen
+
+assistant: Pizza bestellen klinkt heerlijk! Heb je al een favoriete topping in gedachten? Of ga je voor iets nieuws?
+
+user: Ik hou van heel pittig eten, dus iets met veel pepers denk ik
+
+assistant: Pittige pizza klinkt fantastisch! Het is altijd leuk om je smaakpapillen een beetje uit te dagen. Heb je al een favoriete plek waar je je pizza bestelt, of ga je iets nieuws proberen?
+
+user: Misschien ga ik iets nieuws proberen inderdaad! Goed idee haha
+
+assistant: Dat klinkt spannend! Nieuwe dingen proberen kan altijd leuk zijn. Heb je al gekeken naar een restaurant of een specifieke pizza die je wilt proberen?"
+P027;low;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: Goed hoor, bijna vrij
+
+assistant: Dat klinkt goed! Heb je plannen voor je vrije tijd?
+
+user: Ik ga straks pizza bestellen denk ik
+
+assistant: Pizza klinkt heerlijk! Heb je een favoriete topping?
+
+user: pepers
+
+assistant: Peper is een geweldige keuze! Het geeft echt een lekkere kick. Hoe voel je je verder vandaag?
+
+user: Goed, lekker druk vandaag op werk
+
+assistant: Fijn om te horen dat je je goed voelt! Een drukke werkdag kan soms ook energiek zijn.
+
+user: klopt
+
+assistant: Mooi dat je dat zo ervaart! Geniet van je avond en de pizza straks."
+P028;low;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: I had a lovely day at work today
+
+assistant: That sounds wonderful! It's nice to hear you had a good day.
+
+user: Yes thank you
+
+assistant: You're welcome! I'm glad to hear that.
+
+user: I had a lot of guests in the restaurant today
+
+assistant: That must have kept things lively! It’s great to have a busy day like that.
+
+user: Yes it was
+
+assistant: I’m glad to hear it! It sounds like you had a fulfilling day.
+
+user: Mhm
+
+assistant: It's nice to have those moments. How are you feeling now after such a busy day?"
+P028;high;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: I had an amazing day at work today
+
+assistant: That’s wonderful to hear! What made your day so amazing?
+
+user: We had a lot of guests coming to our restaurant
+
+assistant: That sounds exciting! It must have been a lively atmosphere. How did you feel about the busy day with all the guests?
+
+user: I feel amazing and proud of the team
+
+assistant: It’s great to hear you feel proud of your team! Teamwork can really make a difference in a busy environment. What do you think contributed to your team's success today?
+
+user: I think the way we worked together made it as succes
+
+assistant: Collaboration is such a key factor! It sounds like you all really supported each other. How do you usually celebrate those successful days with your team?
+
+user: We have a drink after work and divide the tips
+
+assistant: That sounds like a nice way to unwind and celebrate together! Sharing tips must feel rewarding too. How do you usually feel after those post-work gatherings?"
+P029;high;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: terrible
+
+assistant: I’m really sorry to hear that. What made it so terrible for you?
+
+user: I arrived too late at work 
+
+assistant: That sounds frustrating. Was there something specific that caused the delay, or was it just one of those mornings?
+
+user: there were no trains going
+
+assistant: That must have been really stressful! It’s tough when transportation issues throw off your plans. How did you feel about the rest of your day after that rough start?
+
+user: I did not manage to feel better actually
+
+assistant: I understand; it can be hard to shake off a rough start. What do you think contributed to that feeling for the rest of the day?
+
+user: the delay of the train
+
+assistant: That makes sense. It can really set a negative tone for the day. Were there any moments or activities at work that helped distract you or lift your spirits, even just a little?"
+P029;low;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: I had a terrible day
+
+assistant: I'm sorry to hear that. It can be really tough when days don't go as planned.
+
+user: Yes, there were no trains going anymore
+
+assistant: That sounds frustrating. Transportation issues can really throw off your whole day.
+
+user: Yeah it made me so angry
+
+assistant: It's completely understandable to feel angry in that situation. Those kinds of delays can be really stressful.
+
+user: it was indeed
+
+assistant: I can imagine. It’s tough when things are out of our control.
+
+user: Yes but now I already feel a bit better
+
+assistant: I'm glad to hear that you're feeling a bit better now. It's nice when time helps ease those feelings."
+P030;low;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: I am tired cause I had a night shift
+
+assistant: That sounds exhausting. It's important to take care of yourself after a long shift. How are you feeling overall?
+
+user: Besides this I feel good
+
+assistant: I'm glad to hear that! It's nice to have some good feelings amidst the tiredness. What else has been going well for you?
+
+user: The weather is nice today, that makes me feel better
+
+assistant: It's great how nice weather can lift our spirits. Enjoying the sunshine can really make a difference. Do you have any plans to enjoy it?
+
+user: I am going to have lunch in the city centre
+
+assistant: That sounds lovely! A nice lunch in the city can be a refreshing break. I hope you enjoy it!
+
+user: Thank you!
+
+assistant: You're welcome! Enjoy your lunch!"
+P030;high;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: I had a night shift so now I am tired
+
+assistant: That sounds exhausting! Night shifts can really take a toll on your energy levels. How are you feeling now that your shift is over? Are you planning to rest soon?
+
+user: Yes I am going to take a nap
+
+assistant: That sounds like a great idea! A nap can really help recharge your batteries. Do you have a favorite way to unwind before you sleep, or do you just dive right in?
+
+user: Lets dive right in haha
+
+assistant: Haha, that’s the spirit! Sometimes you just need to catch those Z's as quickly as possible. Do you usually sleep well after a night shift, or do you find it challenging?
+
+user: Most of the times I can sleep well after my night shift. But when the weather is really hot it is a bit more difficult
+
+assistant: I can imagine! Hot weather can definitely make it tough to get comfortable. Do you have any tricks you use to cool down or make your sleeping environment more comfortable?
+
+user: Taking a cold shower helps with this
+
+assistant: A cold shower sounds refreshing and a great way to cool down! It must feel nice to relax after a long shift. Do you find that it helps you feel more awake before you sleep, or does it just help you settle in?"
+P031;low;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: Good!
+
+assistant: I'm glad to hear that! What made it good for you?
+
+user: We had dinner with all the team members of the shop
+
+assistant: That sounds nice! It must have been great to share a meal with everyone. How did it feel to spend that time together?
+
+user: I think it makes the team stronger
+
+assistant: Absolutely, building those connections can really strengthen a team. It’s nice to have those moments together. How do you feel about your team overall?
+
+user: I am proud of them!
+
+assistant: That's wonderful to hear! Feeling proud of your team is such a positive sentiment. It sounds like you have a great dynamic.
+
+user: Yes we have
+
+assistant: That’s great! It’s always nice to have a supportive environment. How does that affect your overall mood at work?"
+P031;high;"assistant: Hi, my name is Sam. How was your day at work?
+
+user: Good!
+
+assistant: I’m glad to hear that! What made it a good day for you?
+
+user: We had a dinner with all team members of our store
+
+assistant: That sounds like a fun way to bond with your team! How did the dinner go? Did you enjoy the food or have any memorable moments?
+
+user: We had a great time together and I think our team is even better know
+
+assistant: It’s wonderful to hear that! Building those connections can really strengthen a team. What do you think contributed most to the great atmosphere during the dinner?
+
+user: That we talked about other subjects than just work related stuff
+
+assistant: That makes a lot of sense! It’s nice to connect on a personal level. What kind of topics did you all discuss? Did anything surprising or particularly funny come up?
+
+user: No, the overall vibe was just nice!
+
+assistant: A nice vibe is so important! It sounds like everyone was relaxed and enjoying each other's company. How are you feeling about your team dynamics after that dinner? Do you think it will change how you all work together moving forward?"
